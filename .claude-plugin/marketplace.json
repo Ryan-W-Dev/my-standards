@@ -1,5 +1,6 @@
 {
   "name": "my-standards-marketplace",
+  "description": "Marketplace for the my-standards plugin: my personal coding standards and conventions for Claude Code.",
   "owner": {
     "name": "Ryan Wynn"
   },
