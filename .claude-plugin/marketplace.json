@@ -1,0 +1,13 @@
+{
+  "name": "my-standards-marketplace",
+  "owner": {
+    "name": "Ryan Wynn"
+  },
+  "plugins": [
+    {
+      "name": "my-standards",
+      "source": ".",
+      "description": "My personal coding standards and conventions, packaged as skills so Claude applies them consistently across projects."
+    }
+  ]
+}
